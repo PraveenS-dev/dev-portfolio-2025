@@ -4,8 +4,15 @@ import { FaBriefcase } from "react-icons/fa";
 const experiences = [
   {
     role: "Full Stack Developer",
+    company: "Elroi Software Solutions, Madurai",
+    duration: "Jun 2026 – Present",
+    description:
+      "Developing and maintaining ERP solutions focused on Accounting and Inventory Management using PHP and Laravel. Working on modules such as sales, purchase, GST, payroll, leave management, and user permissions while implementing new features, fixing bugs, and optimizing existing functionalities.",
+  },
+  {
+    role: "Full Stack Developer",
     company: "Ardhas Technology, Coimbatore",
-    duration: "Oct 2024 – Present",
+    duration: "Oct 2024 – May 2026",
     description:
       "Developing scalable web applications using Laravel, React, and Docker. Designed and deployed dual backend architecture (Laravel + Node.js) with CI/CD pipelines.",
   },

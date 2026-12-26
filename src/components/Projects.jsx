@@ -4,12 +4,27 @@ import { FiGithub, FiExternalLink } from "react-icons/fi";
 
 const projects = [
     {
+        title: "Lanceo – Freelance Marketplace",
+        description:
+            "A full-stack freelance marketplace platform connecting clients and freelancers. Features project management, milestone-based payments, real-time communication, and secure payment processing with an escrow-based workflow.",
+        tech: ["React", "Node.js", "Express.js", "TypeScript", "MongoDB", "Socket.IO", "Razorpay", "AWS EC2"],
+        link: "https://github.com/PraveenS-dev/Lanceo",
+        live_link: "https://www.lanceo.novrix.online/login",
+    },
+    {
+        title: "JobSeekr Mobile App",
+        description:
+            "A cross-platform job recruitment mobile application built with React Native and Expo. Enables job seekers to explore opportunities, manage applications, connect with employers, and access real-time chat functionality.",
+        tech: ["React Native", "Expo", "Node.js", "MongoDB", "REST APIs", "Socket.IO"],
+        link: "https://github.com/PraveenS-dev/jobseekr-mobile",
+    },
+    {
         title: "JobSeekr Platform",
         description:
             "A full-stack recruitment platform built with React, Laravel, and Node.js. Supports job seekers, employers, and admins with real-time features.",
         tech: ["React", "Laravel", "Node.js", "Docker", "MySQL", "MongoDB"],
         link: "https://github.com/PraveenS-dev/jobseekr-platform",
-        live_link: "https://jobseekr-platform.vercel.app/",
+        live_link: "https://jobseekr.novrix.online/",
     },
     {
         title: "MERN Project",
