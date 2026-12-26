@@ -1,6 +1,32 @@
+
 import { motion } from "framer-motion";
-import { FaReact, FaLaravel, FaNodeJs, FaPhp, FaDocker, FaGitAlt, FaBootstrap } from "react-icons/fa";
-import { SiTailwindcss, SiMongodb, SiMysql, SiExpress, SiTypescript } from "react-icons/si";
+import {
+  FaReact,
+  FaLaravel,
+  FaNodeJs,
+  FaPhp,
+  FaDocker,
+  FaGitAlt,
+  FaBootstrap,
+  FaHtml5,
+  FaCss3Alt,
+  FaLinux,
+} from "react-icons/fa";
+import {
+  SiTailwindcss,
+  SiMongodb,
+  SiMysql,
+  SiExpress,
+  SiTypescript,
+  SiJavascript,
+  SiAmazon,
+  SiNginx,
+  SiPostman,
+  SiSocketdotio,
+  SiRazorpay,
+  SiGithub,
+  SiReact ,
+} from "react-icons/si";
 
 const skills = [
   {
@@ -10,6 +36,10 @@ const skills = [
       { name: "Tailwind", icon: <SiTailwindcss className="text-cyan-400" /> },
       { name: "Bootstrap", icon: <FaBootstrap className="text-purple-600" /> },
       { name: "TypeScript", icon: <SiTypescript className="text-blue-500" /> },
+      { name: "JavaScript", icon: <SiJavascript className="text-yellow-400" /> },
+      { name: "React Native", icon: <SiReact className="text-sky-500" /> },
+      { name: "HTML5", icon: <FaHtml5 className="text-orange-500" /> },
+      { name: "CSS3", icon: <FaCss3Alt className="text-blue-500" /> },
     ],
   },
   {
@@ -19,6 +49,9 @@ const skills = [
       { name: "Node.js", icon: <FaNodeJs className="text-green-500" /> },
       { name: "Express.js", icon: <SiExpress className="text-gray-600" /> },
       { name: "PHP", icon: <FaPhp className="text-indigo-500" /> },
+      { name: "REST APIs", icon: <span className="text-green-500 font-bold">API</span> },
+      { name: "JWT Auth", icon: <span className="text-yellow-500 font-bold">JWT</span> },
+      { name: "Socket.IO", icon: <SiSocketdotio className="text-white" /> },
     ],
   },
   {
@@ -33,11 +66,27 @@ const skills = [
     items: [
       { name: "Docker", icon: <FaDocker className="text-sky-600" /> },
       { name: "Git", icon: <FaGitAlt className="text-orange-500" /> },
+      { name: "GitHub", icon: <SiGithub className="text-gray-800 dark:text-white" /> },
+      { name: "Postman", icon: <SiPostman className="text-orange-500" /> },
       { name: "CI/CD", icon: <span className="text-purple-500 font-bold">⚡</span> },
     ],
   },
+  {
+    category: "Cloud & Deployment",
+    items: [
+      { name: "AWS EC2", icon: <SiAmazon className="text-orange-500" /> },
+      { name: "AWS S3", icon: <SiAmazon className="text-orange-500" /> },
+      { name: "Linux", icon: <FaLinux className="text-yellow-500" /> },
+      { name: "Nginx", icon: <SiNginx className="text-green-500" /> },
+    ],
+  },
+  {
+    category: "Integrations",
+    items: [
+      { name: "Razorpay", icon: <SiRazorpay className="text-blue-500" /> },
+    ],
+  },
 ];
-
 
 const Skills = () => {
   return (
@@ -74,7 +123,9 @@ const Skills = () => {
                     className="flex items-center space-x-3 p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 transition"
                   >
                     <div className="text-2xl">{skill.icon}</div>
-                    <span className="text-gray-700 dark:text-gray-300 font-medium">{skill.name}</span>
+                    <span className="text-gray-700 dark:text-gray-300 font-medium">
+                      {skill.name}
+                    </span>
                   </motion.div>
                 ))}
               </div>

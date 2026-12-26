@@ -25,7 +25,7 @@ export default function About() {
                 >
                     <div className="relative">
                         <img
-                            src="/Image.jpeg"
+                            src="/profile.jpg"
                             alt="Praveen Kumar"
                             className="w-40 h-40 md:w-56 md:h-56 rounded-full object-cover 
                             border-4 border-cyan-500/70 shadow-lg hover:shadow-xl 
