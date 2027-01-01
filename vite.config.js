@@ -12,4 +12,15 @@ export default defineConfig({
     port: 5173, // optional, your port
     allowedHosts: ['all']
   },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          react: ['react', 'react-dom'],
+          motion: ['framer-motion', 'gsap', 'lenis'],
+          icons: ['react-icons'],
+        },
+      },
+    },
+  },
 })
